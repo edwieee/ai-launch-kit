@@ -1,0 +1,105 @@
+{
+  "films": [
+    {
+      "slug": "gravity-line",
+      "title": "Gravity Line",
+      "note": "Automated test edit \u00b7 Three shots selected from the 1917 mountain railway reel.",
+      "duration": 12,
+      "lines": [
+        "The mountain sets the pace.",
+        "A bend takes the world out of sight.",
+        "For a moment, the line belongs to the trees."
+      ]
+    },
+    {
+      "slug": "the-bend",
+      "title": "The Bend",
+      "note": "A seven-second timing and portrait-framing study, rendered from an automated test selection.",
+      "duration": 7.0,
+      "lines": [
+        "Passengers lean into the bend.",
+        "The hills hold their place as the carriage slips away."
+      ]
+    }
+  ],
+  "rows": [
+    [
+      {
+        "label": "B1-1",
+        "beat": 1,
+        "line": "The mountain sets the pace.",
+        "start": 12.0,
+        "image": "/film/frames/B1-1.jpg",
+        "description": "The ridge of Mount Tamalpais seen across water."
+      },
+      {
+        "label": "B1-2",
+        "beat": 1,
+        "line": "The mountain sets the pace.",
+        "start": 21.0,
+        "image": "/film/frames/B1-2.jpg",
+        "description": "The mountain in shadow."
+      },
+      {
+        "label": "B1-3",
+        "beat": 1,
+        "line": "The mountain sets the pace.",
+        "start": 32.0,
+        "image": "/film/frames/B1-3.jpg",
+        "description": "A lookout crowded with visitors."
+      }
+    ],
+    [
+      {
+        "label": "B2-1",
+        "beat": 2,
+        "line": "A bend takes the world out of sight.",
+        "start": 44.0,
+        "image": "/film/frames/B2-1.jpg",
+        "description": "The octagonal lookout above the hillside."
+      },
+      {
+        "label": "B2-2",
+        "beat": 2,
+        "line": "A bend takes the world out of sight.",
+        "start": 56.0,
+        "image": "/film/frames/B2-2.jpg",
+        "description": "Lettering on the front of the gravity car."
+      },
+      {
+        "label": "B2-3",
+        "beat": 2,
+        "line": "A bend takes the world out of sight.",
+        "start": 67.0,
+        "image": "/film/frames/B2-3.jpg",
+        "description": "Passengers riding the open car."
+      }
+    ],
+    [
+      {
+        "label": "B3-1",
+        "beat": 3,
+        "line": "For a moment, the line belongs to the trees.",
+        "start": 81.0,
+        "image": "/film/frames/B3-1.jpg",
+        "description": "The view downhill behind the passengers."
+      },
+      {
+        "label": "B3-2",
+        "beat": 3,
+        "line": "For a moment, the line belongs to the trees.",
+        "start": 93.0,
+        "image": "/film/frames/B3-2.jpg",
+        "description": "The car rounds a hillside bend."
+      },
+      {
+        "label": "B3-3",
+        "beat": 3,
+        "line": "For a moment, the line belongs to the trees.",
+        "start": 105.0,
+        "image": "/film/frames/B3-3.jpg",
+        "description": "Passengers gather at the station."
+      }
+    ]
+  ]
+}

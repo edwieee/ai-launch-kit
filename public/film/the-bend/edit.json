@@ -1,0 +1,52 @@
+{
+  "selections": {
+    "manifest": "479f6cc3ad2686dfe5ea03978b82317e7484674e12ebd0d35f5a78e8278c561d",
+    "reviewer": "Automated render smoke test (fixture; no human approval)",
+    "rightsReviewed": true,
+    "picks": [
+      "B1-3",
+      "B2-2"
+    ]
+  },
+  "shots": [
+    {
+      "label": "B1-3",
+      "beat": 1,
+      "line": "Passengers lean into the bend.",
+      "item": "MountTam1917",
+      "start": 62.0,
+      "seconds": 3.0,
+      "focus": 0.54,
+      "image": "frames/B1-3.jpg"
+    },
+    {
+      "label": "B2-2",
+      "beat": 2,
+      "line": "The hills hold their place as the carriage slips away.",
+      "item": "MountTam1917",
+      "start": 88.0,
+      "seconds": 4.0,
+      "focus": 0.92,
+      "image": "frames/B2-2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "MountTam1917",
+      "title": "[Mount Tamalpais Gravity Railroad]",
+      "creator": "Unknown",
+      "date": "1917",
+      "description": "Railroad transporting tourists to top of Marin County's highest peak.",
+      "rights": "",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "designation": "Public-domain designation",
+      "item": "https://archive.org/details/MountTam1917",
+      "derivative": "https://archive.org/download/MountTam1917/MountTam1917.mp4",
+      "sha1": "97706b6d53855bc381ac2a986d2d83dfc65c266d",
+      "file": "media/97706b6d53855bc381ac2a986d2d83dfc65c266d.mp4",
+      "length": 118.55,
+      "checked": "2026-12-11T09:28:37.001215+00:00"
+    }
+  ],
+  "duration": 7.0
+}

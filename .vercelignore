@@ -1,0 +1,5 @@
+.venv/
+.work/
+.research/
+docs/checks/
+__pycache__/

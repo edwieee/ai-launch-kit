@@ -1,0 +1,66 @@
+{
+  "selections": {
+    "manifest": "e766666d0cc5fb457eb30c3a8d0632f385fe054b41c31224abf35a72eb6fc67d",
+    "reviewer": "Codex automated test fixture",
+    "selectionMode": "automated-test",
+    "humanApproved": false,
+    "rightsReviewed": true,
+    "rightsReviewBasis": "Automated review of archive metadata and source provenance. No human approval recorded.",
+    "picks": [
+      "B1-1",
+      "B2-3",
+      "B3-2"
+    ]
+  },
+  "shots": [
+    {
+      "label": "B1-1",
+      "beat": 1,
+      "line": "The mountain sets the pace.",
+      "item": "MountTam1917",
+      "start": 12.0,
+      "seconds": 4,
+      "focus": 0.5,
+      "image": "frames/B1-1.jpg"
+    },
+    {
+      "label": "B2-3",
+      "beat": 2,
+      "line": "A bend takes the world out of sight.",
+      "item": "MountTam1917",
+      "start": 67.0,
+      "seconds": 4,
+      "focus": 0.5,
+      "image": "frames/B2-3.jpg"
+    },
+    {
+      "label": "B3-2",
+      "beat": 3,
+      "line": "For a moment, the line belongs to the trees.",
+      "item": "MountTam1917",
+      "start": 93.0,
+      "seconds": 4,
+      "focus": 0.5,
+      "image": "frames/B3-2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "MountTam1917",
+      "title": "[Mount Tamalpais Gravity Railroad]",
+      "creator": "Unknown",
+      "date": "1917",
+      "description": "Railroad transporting tourists to top of Marin County's highest peak.",
+      "rights": "",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "designation": "Public-domain designation",
+      "item": "https://archive.org/details/MountTam1917",
+      "derivative": "https://archive.org/download/MountTam1917/MountTam1917.mp4",
+      "sha1": "97706b6d53855bc381ac2a986d2d83dfc65c266d",
+      "file": "media/97706b6d53855bc381ac2a986d2d83dfc65c266d.mp4",
+      "length": 118.55,
+      "checked": "2026-12-11T09:25:05.172872+00:00"
+    }
+  ],
+  "duration": 12
+}

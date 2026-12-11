@@ -1,0 +1,53 @@
+{
+  "1": [
+    {
+      "item": "MountTam1917",
+      "start": 12,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 21,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 32,
+      "focus": 0.5
+    }
+  ],
+  "2": [
+    {
+      "item": "MountTam1917",
+      "start": 44,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 56,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 67,
+      "focus": 0.5
+    }
+  ],
+  "3": [
+    {
+      "item": "MountTam1917",
+      "start": 81,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 93,
+      "focus": 0.5
+    },
+    {
+      "item": "MountTam1917",
+      "start": 105,
+      "focus": 0.5
+    }
+  ]
+}

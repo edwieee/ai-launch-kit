@@ -1,0 +1,59 @@
+{
+  "video": {
+    "gravity-line/landscape": {
+      "size": [
+        1280,
+        720
+      ],
+      "frames": 288,
+      "duration": 12.0
+    },
+    "gravity-line/vertical": {
+      "size": [
+        720,
+        1280
+      ],
+      "frames": 288,
+      "duration": 12.0
+    },
+    "the-bend/landscape": {
+      "size": [
+        1280,
+        720
+      ],
+      "frames": 168,
+      "duration": 7.0
+    },
+    "the-bend/vertical": {
+      "size": [
+        720,
+        1280
+      ],
+      "frames": 168,
+      "duration": 7.0
+    }
+  },
+  "browser": [
+    "Home without media",
+    "Exact prompt clipboard match",
+    "Installation command copied",
+    "X intent redirects",
+    "Unknown event 404",
+    "Four video playback checks",
+    "Frame picker state",
+    "Six process artifact links",
+    "Mobile overflow at 320, 390 and 768px",
+    "No browser runtime errors",
+    "Follow intent opens before confirmation",
+    "Unconfirmed ZIP and prompt requests redirect to the gate",
+    "Old public file locations are unavailable",
+    "Self-confirmation unlocks the matching ZIP and prompt",
+    "Unlock survives reload and is isolated between browsers",
+    "Renamed skill installs from the gated ZIP"
+  ],
+  "checksums": {
+    "desktop.png": "ad61acc91f9e1445f04dfd9eddd02eacc2eec44c4c77c6a9c357c57b0f8e1c59",
+    "frame-picker.png": "968b3db7ac61ea1e28f6634a94d561e369b78ad5e3647578bac502185b883cd2",
+    "mobile.png": "9a9f811ebb599048f5c9ed2418a380a9c923f3f6aae9fa3bdfa26460f8d80e31"
+  }
+}

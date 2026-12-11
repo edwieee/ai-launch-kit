@@ -1,0 +1,15 @@
+Make a cinematic launch video for the release described below. Work as my editor in a terminal-enabled agent. Deliver an actual silent rough cut I can finish with voice, music and product shots.
+
+1. Find the story. If I supply a script, keep my words. If I supply a brief, draft a short script with a concrete opening image, a turn that reveals what changes for the viewer, and a closing invitation. Ask me to approve the draft. Flag any claim or product demonstration that needs evidence from me. Use old film as a visual analogy.
+
+2. Plan the edit. Give each beat a reading time, a visual action and two search ideas. For “less waiting,” for example, try a station clock followed by a departing train. Design the transition between shots: a repeated movement, a change of scale or a deliberate pause. Use details that an archive camera could actually have recorded.
+
+3. Scout real footage. Use Python to query archive.org/advancedsearch.php for movies, starting with a relevant collection such as Prelinger. Read archive.org/metadata/{identifier} before choosing a file. Check its description, creator, date, rights notes, license URL and playable MP4. If results are poor, change the visible subject or search a different collection. Record actual search results and item links. Check that media bytes can be decoded before promising a shot. If access fails, report the failing stage.
+
+4. Give me a casting sheet for the shots. Aim for three visually different choices per beat when the footage supports them. Decode each frame at its actual source in-point. Watch the full proposed interval for cuts, title cards, fades or a subject leaving the portrait crop. Make one row per beat. Label each choice and give its film, timestamp, duration, source link, rights designation and proposed portrait focus. Let me play the excerpts. Flag conflicting or unclear rights and replace those options. Preserve attribution for accepted licenses. Stop here until I select the labels and confirm rights for this use.
+
+5. Cut what I selected. Use FFmpeg to assemble those intervals in script order, mute the source audio and preserve the source proportions. Frame each portrait shot around its subject. Deliver landscape and vertical H.264 MP4s at 24 fps, timed WebVTT text, edit decisions and credits. Decode frames across every join in both formats and check that the final cue ends with the film. If I request a replacement, present new choices for that beat and keep the other picks visible for confirmation.
+
+If the ai-launch-video-kit skill is installed, use its scripts and review page. Its standard exports are 1280x720 and 720x1280. Without the skill, perform the workflow with the available Python and FFmpeg tools and state which files you actually produced.
+
+My launch brief or script:
